@@ -1,0 +1,41 @@
+
+:root {
+  --clay: #C97D5D;
+  --cream: #F1E4D3;
+  --dark: #3B2A22;
+  --sage: #8A9A7B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+button {
+  font-family: inherit;
+}
+
+input[type='number'] {
+  font-family: inherit;
+}

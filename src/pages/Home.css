@@ -1,0 +1,16 @@
+.home-page {
+  min-height: 60vh;
+}
+
+.about-section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 30px;
+  color: #3B2A22;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.about-section p {
+  margin-bottom: 20px;
+}

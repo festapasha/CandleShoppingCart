@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 40px;
+  background: #F1E4D3;
+  border-bottom: 1px solid rgba(59, 42, 34, 0.12);
+}
+
+.navbar-logo {
+  font-family: 'Caveat', 'Segoe Script', cursive;
+  font-weight: 700;
+  font-size: 30px;
+  color: #3B2A22;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #3B2A22;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  transition: color 0.15s ease;
+}
+
+.navbar-links a:hover {
+  color: #C97D5D;
+}
+
+.navbar-links a.active {
+  color: #C97D5D;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 20px;
+  }
+  .navbar-links {
+    gap: 18px;
+  }
+}

@@ -1,0 +1,40 @@
+.shop-page {
+  padding: 30px 40px 10px;
+}
+
+.shop-title {
+  text-align: center;
+  color: #3B2A22;
+  font-family: 'Caveat', cursive;
+  font-size: 34px;
+  margin-bottom: 24px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.more-candles-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 32px 0 10px;
+}
+
+.more-candles-btn {
+  background: #3B2A22;
+  color: #F1E4D3;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.more-candles-btn:hover {
+  background: #C97D5D;
+}

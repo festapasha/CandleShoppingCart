@@ -1,0 +1,198 @@
+.build-page {
+  padding: 30px 40px 10px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.build-title {
+  color: #C97D5D;
+  font-family: 'Caveat', cursive;
+  font-size: 34px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.build-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 40px;
+}
+
+.build-options {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.build-field label {
+  display: block;
+  font-weight: 700;
+  color: #3B2A22;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.build-field select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d8c9b8;
+  background: white;
+  font-size: 14px;
+  color: #3B2A22;
+}
+
+.wick-row {
+  display: flex;
+  gap: 10px;
+}
+
+.wick-row select {
+  flex: 1;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chip {
+  background: #F1E4D3;
+  border: 1px solid #C97D5D;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #3B2A22;
+}
+
+.chip button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+  color: #C97D5D;
+  line-height: 1;
+}
+
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.sticker-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: white;
+  border: 2px solid #e4d9cb;
+  border-radius: 8px;
+  padding: 10px 4px;
+  cursor: pointer;
+}
+
+.sticker-btn.selected {
+  border-color: #8A9A7B;
+  background: #eef1e9;
+}
+
+.sticker-emoji {
+  font-size: 24px;
+}
+
+.sticker-name {
+  font-size: 11px;
+  color: #3B2A22;
+}
+
+.sticker-price {
+  font-size: 11px;
+  color: #C97D5D;
+  font-weight: 700;
+}
+
+.build-summary {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  height: fit-content;
+  box-shadow: 0 2px 8px rgba(59, 42, 34, 0.08);
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  color: #3B2A22;
+  font-size: 15px;
+  border-bottom: 1px solid #f0e8dc;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 18px;
+  border-bottom: none;
+  border-top: 2px solid #3B2A22;
+  margin-top: 6px;
+  padding-top: 12px;
+}
+
+.build-add-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.added-msg {
+  color: #8A9A7B;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(59, 42, 34, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: white;
+  padding: 28px 32px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 320px;
+}
+
+.modal p {
+  color: #3B2A22;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.modal button {
+  background: #3B2A22;
+  color: #F1E4D3;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .build-layout {
+    grid-template-columns: 1fr;
+  }
+}
